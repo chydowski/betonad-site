@@ -450,14 +450,38 @@
     .problems-grid { grid-template-columns: 1fr; }
     .approach-grid { grid-template-columns: 1fr 1fr; }
     .diff-grid { grid-template-columns: 1fr; }
-    .case-card { grid-template-columns: 1fr; }
-    .hero-stats { flex-wrap: wrap; gap: 32px; }
-    .hero { padding-top: 120px; }
+    .case-card { grid-template-columns: 1fr; gap: 24px; padding: 28px 20px; }
+    .hero-stats { flex-wrap: wrap; gap: 24px; }
+    .hero-stat-value { font-size: 1.8rem; }
+    .hero { padding-top: 120px; min-height: auto; }
+    .hero-cta { width: 100%; justify-content: center; }
+    .cta-section { padding: 100px 20px; }
+    .cta-email { font-size: 0.95rem; padding: 16px 28px; }
+    .section-title { font-size: 1.8rem; }
+    .case-card h3 { font-size: 1.2rem; }
+    .case-metric { padding: 16px 12px; }
+    .case-metric-value { font-size: 1.4rem; }
+    .case-metric.highlight-metric .case-metric-value { font-size: 1.6rem; }
+    .approach-principle { font-size: 0.9rem; padding: 16px 20px; }
   }
   @media (max-width: 600px) {
+    section { padding: 60px 16px; }
     .approach-grid { grid-template-columns: 1fr; }
-    .hero h1 { letter-spacing: -1px; }
-    .case-metrics { grid-template-columns: 1fr 1fr; }
+    .hero h1 { font-size: 2.2rem; letter-spacing: -1px; }
+    .hero p { font-size: 0.95rem; }
+    .hero-stats { gap: 20px; margin-top: 48px; padding-top: 28px; }
+    .hero-stat-value { font-size: 1.5rem; }
+    .hero-stat-label { font-size: 0.75rem; }
+    .case-metrics { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .case-metric { padding: 14px 10px; }
+    .case-metric-value { font-size: 1.2rem; }
+    .case-metric-label { font-size: 0.7rem; }
+    .case-metric.highlight-metric .case-metric-value { font-size: 1.4rem; }
+    .problem-card { padding: 24px 20px; }
+    .diff-card { padding: 24px 20px; }
+    .approach-card { padding: 24px 20px; }
+    .glow-orb { display: none; }
+    .nav-cta { padding: 8px 18px; font-size: 0.8rem; }
   }
 </style>
 </head>
